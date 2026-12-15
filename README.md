@@ -12,7 +12,8 @@
 > Student: Dwij Vala | Candidate Registration Number: 2505369
 > 
 
-Open the interactive Figma prototype
+Figma Prototype Link
+https://www.figma.com/proto/zS73SATLtb4PjEaEGJFxHm/Critical-Creative-Thinking-SA-Dwij-Vala?node-id=0-1&t=7lhRcGddt9QUlPRS-1
 
 ---
 
